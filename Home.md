@@ -33,11 +33,11 @@ O jogo consiste em controlar um personagem em um mapa labiríntico, fugindo de i
 
 ├── classes/
 
-|   ├── player.py
+ |   ├── player.py
 
-|   ├── fase1.py
+ |   ├── fase1.py
 
-|   ├── menu.py
+ |   ├── menu.py
 
 ├── main.py
 
