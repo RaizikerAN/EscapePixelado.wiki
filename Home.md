@@ -27,12 +27,13 @@ O jogo consiste em controlar um personagem em um mapa labiríntico, fugindo de i
   * Implementação de comando de voz simples.
 
 ### 2.2 Arquitetura do Código (03/08/25)
-`EscapePixelado/                                                                                                     ├── assets/                                                                                                                                                                                                               
-├── classes/                                                                                                          
-|   ├── player.py                                                                                                     
-|   ├── fase1.py                                                                                                       
-|   ├── menu.py                                                                                                                                                                                                            
-├── main.py                                                                                                                                                                                                                                                                                                                      
+`EscapePixelado/
+├── assets/
+├── classes/
+|   ├── player.py
+|   ├── fase1.py
+|   ├── menu.py
+├── main.py
 └── requeriments.txt`
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
