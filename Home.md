@@ -26,8 +26,7 @@ O jogo consiste em controlar um personagem em um mapa labiríntico, fugindo de i
   * Sons de fundo e efeitos sonoros.
   * Implementação de comando de voz simples.
 
-### 2.2 Arquitetura do Código (03/08/25)
-`
+### 2.2 Arquitetura do Código (03/08/25):
 EscapePixelado/
 
 ├── assets/
@@ -43,7 +42,6 @@ EscapePixelado/
 ├── main.py
 
 └── requeriments.txt
-`
 
 ## 3. Etapas de Entrega (Cronograma Detalhado)
 ### *Tempo não fixo
